@@ -13,8 +13,6 @@ The whole Louisiana coast, 88.90-94.30 W, 28.75-30.75 N, in 59 regions of 0.45 b
 that grid have no water data). Zooms 10-14 (about 10 m pixels at zoom 14), 26,370 tiles, about 410 MB. Inland, the
 lower Atchafalaya Basin lakes (Six Mile, Grand, Flat, Duck and others) are included from a USGS sonar survey.
 
-The top-level `{z}` folders and `sources.json` are the old Barataria pilot, kept until the map reads the regions.
-
 ## Format
 
 - `index.json`: every region, with its box and the zooms it has.
